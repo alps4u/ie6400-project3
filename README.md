@@ -1,4 +1,4 @@
-Class: IE6400 Foundations Data Analytics
+Class: IE6400 Foundations Data Analytics Engneering
 Project: Project 3
 This is a project exploring Keyword Co-occurrence Networks in Scientific Publications
 Student: Ka Won Cho (
